@@ -1,0 +1,13 @@
+portfolio/
+│
+├── index.html        (Home)
+├── about.html        (About)
+├── work.html         (Your photos & cinematography)
+│
+├── css/
+│   └── style.css
+│
+└── images/
+    ├── photo1.jpg
+    ├── photo2.jpg
+    ├── film1.jpg
